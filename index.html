@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Whack-A-Virus</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="game-wrapper">
+    <div id="header">
+        <h1>WHACK-A-VIRUS</h1>
+        <div class="stats">
+            <div class="stat-box">SCORE: <span id="score-display">0</span></div>
+            <div class="stat-box">TIME: <span id="time-display">30</span></div>
+        </div>
+    </div>
+
+    <div id="game-board">
+        <div class="hole" id="hole-0"><div class="virus"></div></div>
+        <div class="hole" id="hole-1"><div class="virus"></div></div>
+        <div class="hole" id="hole-2"><div class="virus"></div></div>
+        <div class="hole" id="hole-3"><div class="virus"></div></div>
+        <div class="hole" id="hole-4"><div class="virus"></div></div>
+        <div class="hole" id="hole-5"><div class="virus"></div></div>
+        <div class="hole" id="hole-6"><div class="virus"></div></div>
+        <div class="hole" id="hole-7"><div class="virus"></div></div>
+        <div class="hole" id="hole-8"><div class="virus"></div></div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="overlay">
+        <h2>CLINICAL OUTBREAK!</h2>
+        <p>Use your syringe to eradicate the viruses before time runs out!</p>
+        <p>HIGH SCORE: <span id="start-high-score">0</span></p>
+        <button id="start-btn" class="retro-btn">START OPERATION</button>
+        
+        <div class="leaderboard-section">
+            <h3>GLOBAL TOP OPERATORS</h3>
+            <ul id="leaderboard-list">
+                <li>LOADING...</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Game Over / Initials Screen -->
+    <div id="game-over-screen" class="overlay hidden">
+        <h2>OPERATION COMPLETE</h2>
+        <p>FINAL SCORE: <span id="final-score">0</span></p>
+        
+        <div id="new-high-score-section" class="hidden">
+            <h3 class="blink">NEW HIGH SCORE!</h3>
+            <p>Enter Initials for Global Database:</p>
+            <input type="text" id="initials-input" maxlength="15" autocomplete="off" placeholder="YOUR INITIALS">
+            <p id="upload-status"></p>
+            <button id="submit-score-btn" class="retro-btn">SUBMIT</button>
+        </div>
+        
+        <button id="restart-btn" class="retro-btn">PLAY AGAIN</button>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
